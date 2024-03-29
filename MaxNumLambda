@@ -1,0 +1,6 @@
+#prog to find the maximum of two numbers by using lambda function
+#f means formating string literal
+a=-3
+b=-5
+maximum=lambda a,b: a if a>b else b
+print(f'{maximum(a,b)} is a maximum number')
